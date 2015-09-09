@@ -8,13 +8,15 @@ Hours: Mon-Sat 9am-9pm & Sun 10am-8pm
 
 # Contacts
 GM: Bruce Grambau - bruce@elfco.coop
+
 Finance: Peggy Fogerty - peggy@elfco.coop
+
 Membership / POS: Julia Kramer - julia@elfco.coop
 
 # Lanes
 2 Lanes w/ non-integrated credit card terminals
 
-## Hardware
+# Hardware
 - Scannerscale - Magellan 8400s
 - EPSON TM-H6000iii receipt printers
 - Lane PCs - MiniITX w/ SSD
