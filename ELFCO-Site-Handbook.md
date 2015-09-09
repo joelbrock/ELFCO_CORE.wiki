@@ -9,7 +9,7 @@ Hours: Mon-Sat 9am-9pm & Sun 10am-8pm
 # Contacts
 GM: Bruce Grambau - bruce@elfco.coop
 
-Finance: Peggy Fogerty - peggy@elfco.coop
+Finance: Peggy Cunniffe - peggy@elfco.coop
 
 Membership / POS: Julia Kramer - julia@elfco.coop
 
