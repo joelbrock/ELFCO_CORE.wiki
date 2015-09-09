@@ -7,11 +7,13 @@ http://www.elfco.coop
 Hours: Mon-Sat 9am-9pm & Sun 10am-8pm
 
 # Contacts
-GM: Bruce Grambau - bruce@elfco.coop
+**GM**: Bruce Grambau* - bruce@elfco.coop
 
-Finance: Peggy Cunniffe - peggy@elfco.coop
+**Finance:** Peggy Cunniffe - peggy@elfco.coop
 
-Membership / POS: Julia Kramer - julia@elfco.coop
+**Membership / POS:** Julia Kramer* - julia@elfco.coop
+
+* authorized to make IT support requests
 
 # Lanes
 2 Lanes w/ non-integrated credit card terminals
